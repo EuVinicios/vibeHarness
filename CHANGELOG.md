@@ -5,6 +5,36 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] — "Renovação de dezembro: ferramenta afiada de novo"
+
+Manutenção ampla do projeto após ~2 meses sem commits: toolchain modernizada,
+dependências atualizadas e catálogo do registry re-sincronizado.
+
+### Changed
+
+- **Testes: Jest → Vitest 5** — removidos `jest`, `ts-jest`, `@types/jest` e o
+  modo `--experimental-vm-modules`. Configuração em `vitest.config.ts`
+  (`globals: true`, environment node). 397 testes em 33 arquivos passando.
+- **Dev runner: ts-node → tsx** — `npm run dev` agora usa `tsx` (mais rápido,
+  sem flags ESM).
+- **Dependências atualizadas** — `commander` 15.1, `zod` 4.6.7,
+  `@modelcontextprotocol/sdk` 1.32.2, `fast-glob` 3.3.3, `chalk` 6.0.1,
+  `eslint` 10.16, `typescript-eslint` 8.75, `@types/node` 26.6, `globals` 17.15,
+  `knip` 6.53. TypeScript permanece em **6.x** (7.0 ainda não é suportado pelo
+  typescript-eslint; migração para 7.x quando houver suporte ≥7.1).
+- **engines: Node ≥ 20** — Node 18 está EOL; CI já roda Node 22.
+- **Registry re-sincronizado (2026-12-08)** — 41 entradas com stars/lastPush
+  atualizados via `registry-sync`. **`next-auth` removido do catálogo**: push
+  parado desde 2026-07-22 (> 90 dias, viola os critérios de curadoria do
+  próprio catálogo); `better-auth` permanece como recomendação ativa da
+  categoria auth. `docs/ferramentas-validadas.md` regenerado.
+
+### Notes
+
+- Auditoria de prontidão: **96/100 (grade A)**, 0 findings críticos/altos.
+  Finding médio remanescente: `src/actions/install.ts` e `src/core/apply.ts`
+  acima de 400 linhas (candidatos a refactor em módulos menores).
+
 ## [0.9.0] - 2026-08-17 — "Auditoria Adversarial: fechando os furos do colete salva-vidas"
 
 Resposta à auditoria crítica independente (comitê Architect/AppSec/DPO-LGPD/PM-DX)
