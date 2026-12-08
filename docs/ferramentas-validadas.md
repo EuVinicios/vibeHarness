@@ -13,7 +13,7 @@ Todo projeto do catálogo curado passa por três filtros (sync semanal via GitHu
 - **Atividade:** push nos últimos 90 dias
 - **Licença:** apenas `MIT`, `Apache-2.0`, `BSD-2-Clause`, `BSD-3-Clause`, `ISC`, `CC0-1.0`, `Unlicense` (OSI-approved)
 
-_Último sync do registro: **2026-08-14**._
+_Último sync do registro: **2026-12-08**._
 
 ---
 
@@ -23,12 +23,12 @@ Dependências de runtime do `@vibeharness/cli` (o código que executa na sua má
 
 | Pacote | Papel |
 |--------|-------|
-| `@modelcontextprotocol/sdk` ^1.30.0 | Servidor MCP (stdio) — a interface com os clientes de IA |
-| `chalk` ^6.0.0 | Cores no terminal |
-| `commander` ^15.0.0 | Parsing dos comandos do CLI |
+| `@modelcontextprotocol/sdk` ^1.32.2 | Servidor MCP (stdio) — a interface com os clientes de IA |
+| `chalk` ^6.0.1 | Cores no terminal |
+| `commander` ^15.1.0 | Parsing dos comandos do CLI |
 | `enquirer` ^2.4.1 | Perguntas interativas no terminal |
-| `fast-glob` ^3.3.2 | Varredura de arquivos (scanners, pack, detecção) |
-| `zod` ^4.4.3 | Validação tipada dos inputs das tools MCP |
+| `fast-glob` ^3.3.3 | Varredura de arquivos (scanners, pack, detecção) |
+| `zod` ^4.6.7 | Validação tipada dos inputs das tools MCP |
 
 !!! success "Zero rede em runtime"
     Nenhuma dependência faz chamada de rede durante o uso: o registro é um
@@ -74,7 +74,6 @@ dependências, gera configs e starters (sempre fora do seu `src/`):
 | [Supabase](https://github.com/supabase/supabase) | Banco de dados | ⭐ **padrão** | instala `@supabase/supabase-js` + cliente starter + env vars |
 | [Prisma](https://github.com/prisma/prisma) | Banco de dados | — | instala Prisma + schema starter + env vars |
 | [Drizzle ORM](https://github.com/drizzle-team/drizzle-orm) | Banco de dados | — | instala Drizzle + config + schema starter + env vars |
-| [Auth.js (NextAuth)](https://github.com/nextauthjs/next-auth) | Autenticação | — | instala `next-auth` + starter + env vars |
 | [Better Auth](https://github.com/better-auth/better-auth) | Autenticação | ⭐ **padrão** | instala `better-auth` + starter + env vars |
 | [Stripe Node SDK](https://github.com/stripe/stripe-node) | Pagamentos | ⭐ **padrão** | instala `stripe` + webhook starter (verificação de assinatura) + env vars |
 | [Zod](https://github.com/colinhacks/zod) | Validação de entrada | ⭐ **padrão** | instala `zod` + starter de schema |
@@ -105,112 +104,111 @@ os demais são **recomendações curadas** exibidas no `.vibe/STACK.md`:
 
 | Projeto | ⭐ | Licença | Último push | Nota |
 |---------|---:|---------|-------------|------|
-| [React](https://github.com/facebook/react) | 247,270 | MIT | 2026-08-14 | UI library; pair with Next.js, Vite or Astro. |
-| [Next.js](https://github.com/vercel/next.js) | 141,796 | MIT | 2026-08-14 | Default choice for React fullstack apps; App Router + server actions. |
-| [Tailwind CSS](https://github.com/tailwindlabs/tailwindcss) | 97,253 | MIT | 2026-08-14 | Utility-first CSS; strong AI-codegen affinity. |
-| [Svelte](https://github.com/sveltejs/svelte) | 87,988 | MIT | 2026-08-14 | Compiler-based UI framework; use with SvelteKit. |
-| [Vite](https://github.com/vitejs/vite) | 82,353 | MIT | 2026-08-14 | Fast build tool for SPAs and libraries. |
-| [Astro](https://github.com/withastro/astro) | 61,776 | MIT | 2026-08-14 | Best for content-heavy sites and landing pages. |
+| [React](https://github.com/facebook/react) | 252,506 | MIT | 2026-12-07 | UI library; pair with Next.js, Vite or Astro. |
+| [Next.js](https://github.com/vercel/next.js) | 144,030 | MIT | 2026-12-08 | Default choice for React fullstack apps; App Router + server actions. |
+| [Tailwind CSS](https://github.com/tailwindlabs/tailwindcss) | 99,209 | MIT | 2026-12-07 | Utility-first CSS; strong AI-codegen affinity. |
+| [Svelte](https://github.com/sveltejs/svelte) | 90,322 | MIT | 2026-12-07 | Compiler-based UI framework; use with SvelteKit. |
+| [Vite](https://github.com/vitejs/vite) | 84,522 | MIT | 2026-12-07 | Fast build tool for SPAs and libraries. |
+| [Astro](https://github.com/withastro/astro) | 64,601 | MIT | 2026-12-07 | Best for content-heavy sites and landing pages. |
 
 ### Backend
 
 | Projeto | ⭐ | Licença | Último push | Nota |
 |---------|---:|---------|-------------|------|
-| [NestJS](https://github.com/nestjs/nest) | 76,378 | MIT | 2026-08-14 | Structured, opinionated framework for larger teams. |
-| [Express](https://github.com/expressjs/express) | 69,368 | MIT | 2026-08-01 | Most-known Node HTTP framework; huge ecosystem. |
-| [Fastify](https://github.com/fastify/fastify) | 36,989 | MIT | 2026-08-14 | High-performance alternative to Express with schema validation built in. |
-| [Hono](https://github.com/honojs/hono) | 31,664 | MIT | 2026-08-14 | Ultrafast, portable across Workers, Deno, Bun, Node. |
+| [NestJS](https://github.com/nestjs/nest) | 77,321 | MIT | 2026-12-07 | Structured, opinionated framework for larger teams. |
+| [Express](https://github.com/expressjs/express) | 69,858 | MIT | 2026-12-01 | Most-known Node HTTP framework; huge ecosystem. |
+| [Fastify](https://github.com/fastify/fastify) | 37,512 | MIT | 2026-12-07 | High-performance alternative to Express with schema validation built in. |
+| [Hono](https://github.com/honojs/hono) | 33,387 | MIT | 2026-12-07 | Ultrafast, portable across Workers, Deno, Bun, Node. |
 
 ### Banco de dados
 
 | Projeto | ⭐ | Licença | Último push | Nota |
 |---------|---:|---------|-------------|------|
-| [Supabase](https://github.com/supabase/supabase) — **com apply** | 107,993 | Apache-2.0 | 2026-08-14 | Postgres + Auth + Storage; enable RLS on every table. |
-| [Prisma](https://github.com/prisma/prisma) — **com apply** | 47,577 | Apache-2.0 | 2026-08-14 | Typed ORM with versioned migrations. |
-| [Drizzle ORM](https://github.com/drizzle-team/drizzle-orm) — **com apply** | 35,479 | Apache-2.0 | 2026-08-12 | SQL-first lightweight ORM; great edge/serverless fit. |
+| [Supabase](https://github.com/supabase/supabase) — **com apply** | 115,974 | Apache-2.0 | 2026-12-08 | Postgres + Auth + Storage; enable RLS on every table. |
+| [Prisma](https://github.com/prisma/prisma) — **com apply** | 47,849 | Apache-2.0 | 2026-12-07 | Typed ORM with versioned migrations. |
+| [Drizzle ORM](https://github.com/drizzle-team/drizzle-orm) — **com apply** | 36,626 | Apache-2.0 | 2026-12-07 | SQL-first lightweight ORM; great edge/serverless fit. |
 
 ### Autenticação
 
 | Projeto | ⭐ | Licença | Último push | Nota |
 |---------|---:|---------|-------------|------|
-| [Better Auth](https://github.com/better-auth/better-auth) — **com apply** | 29,542 | MIT | 2026-08-14 | Modern TypeScript-first auth framework. |
-| [Auth.js (NextAuth)](https://github.com/nextauthjs/next-auth) — **com apply** | 28,325 | ISC | 2026-07-22 | Framework-agnostic auth; first-party Next.js integration. |
+| [Better Auth](https://github.com/better-auth/better-auth) — **com apply** | 31,016 | MIT | 2026-12-08 | Modern TypeScript-first auth framework. |
 
 ### Pagamentos
 
 | Projeto | ⭐ | Licença | Último push | Nota |
 |---------|---:|---------|-------------|------|
-| [Stripe Node SDK](https://github.com/stripe/stripe-node) — **com apply** | 4,484 | MIT | 2026-08-14 | Official SDK; always verify webhook signatures and use idempotency keys. |
+| [Stripe Node SDK](https://github.com/stripe/stripe-node) — **com apply** | 4,594 | MIT | 2026-12-07 | Official SDK; always verify webhook signatures and use idempotency keys. |
 
 ### Validação de entrada
 
 | Projeto | ⭐ | Licença | Último push | Nota |
 |---------|---:|---------|-------------|------|
-| [Zod](https://github.com/colinhacks/zod) — **com apply** | 43,461 | MIT | 2026-08-14 | Default schema validation for TypeScript APIs. |
-| [Yup](https://github.com/jquense/yup) — **com apply** | 23,675 | MIT | 2026-08-12 | Mature option, common in form ecosystems. |
-| [Valibot](https://github.com/fabian-hiller/valibot) — **com apply** | 8,928 | MIT | 2026-08-13 | Smaller bundle alternative to Zod. |
+| [Zod](https://github.com/colinhacks/zod) — **com apply** | 44,654 | MIT | 2026-12-02 | Default schema validation for TypeScript APIs. |
+| [Yup](https://github.com/jquense/yup) — **com apply** | 23,644 | MIT | 2026-12-07 | Mature option, common in form ecosystems. |
+| [Valibot](https://github.com/fabian-hiller/valibot) — **com apply** | 9,213 | MIT | 2026-12-06 | Smaller bundle alternative to Zod. |
 
 ### Linting & Estilo
 
 | Projeto | ⭐ | Licença | Último push | Nota |
 |---------|---:|---------|-------------|------|
-| [Prettier](https://github.com/prettier/prettier) — **com apply** | 52,203 | MIT | 2026-08-16 | Opinionated formatter — ends style debates; pair with ESLint (they do not overlap). |
-| [ESLint](https://github.com/eslint/eslint) — **com apply** | 27,457 | MIT | 2026-08-16 | Default linter for JS/TS; flat config (eslint.config.mjs). Dead code and insecure patterns surface here before audit. |
+| [Prettier](https://github.com/prettier/prettier) — **com apply** | 52,516 | MIT | 2026-12-07 | Opinionated formatter — ends style debates; pair with ESLint (they do not overlap). |
+| [ESLint](https://github.com/eslint/eslint) — **com apply** | 27,705 | MIT | 2026-12-07 | Default linter for JS/TS; flat config (eslint.config.mjs). Dead code and insecure patterns surface here before audit. |
 
 ### Testes
 
 | Projeto | ⭐ | Licença | Último push | Nota |
 |---------|---:|---------|-------------|------|
-| [Playwright](https://github.com/microsoft/playwright) — **com apply** | 94,524 | Apache-2.0 | 2026-08-14 | Default E2E browser testing. |
-| [Jest](https://github.com/jestjs/jest) — **com apply** | 45,469 | MIT | 2026-08-14 | Mature runner; preferred when the stack already uses it. |
-| [Testing Library](https://github.com/testing-library/react-testing-library) | 19,644 | MIT | 2026-04-02 | User-centric component testing. Main branch is stable-only (development happens in the testing-library monorepo) — the sync's 90-day push warning for this entry is expected noise. |
-| [Vitest](https://github.com/vitest-dev/vitest) — **com apply** | 16,948 | MIT | 2026-08-14 | Default unit test runner for Vite/TS projects. |
+| [Playwright](https://github.com/microsoft/playwright) — **com apply** | 102,036 | Apache-2.0 | 2026-12-08 | Default E2E browser testing. |
+| [Jest](https://github.com/jestjs/jest) — **com apply** | 45,492 | MIT | 2026-12-07 | Mature runner; preferred when the stack already uses it. |
+| [Testing Library](https://github.com/testing-library/react-testing-library) | 19,703 | MIT | 2026-08-27 | User-centric component testing. Main branch is stable-only (development happens in the testing-library monorepo) — the sync's 90-day push warning for this entry is expected noise. |
+| [Vitest](https://github.com/vitest-dev/vitest) — **com apply** | 17,713 | MIT | 2026-12-08 | Default unit test runner for Vite/TS projects. |
 
 ### Deploy / Hospedagem
 
 | Projeto | ⭐ | Licença | Último push | Nota |
 |---------|---:|---------|-------------|------|
-| [Coolify](https://github.com/coollabsio/coolify) — **com apply** | 60,584 | Apache-2.0 | 2026-08-14 | Self-hostable PaaS (Vercel/Heroku alternative). |
-| [CapRover](https://github.com/caprover/caprover) | 15,129 | Apache-2.0 | 2026-08-08 | Docker-based PaaS; slower release cadence. |
-| [Kamal](https://github.com/basecamp/kamal) | 14,507 | MIT | 2026-08-12 | Deploy web apps anywhere (37signals). Zero-downtime deploys to your own servers. |
+| [Coolify](https://github.com/coollabsio/coolify) — **com apply** | 68,022 | Apache-2.0 | 2026-12-07 | Self-hostable PaaS (Vercel/Heroku alternative). |
+| [CapRover](https://github.com/caprover/caprover) | 15,209 | Apache-2.0 | 2026-12-06 | Docker-based PaaS; slower release cadence. |
+| [Kamal](https://github.com/basecamp/kamal) | 14,797 | MIT | 2026-12-05 | Deploy web apps anywhere (37signals). Zero-downtime deploys to your own servers. |
 
 ### Servidores MCP
 
 | Projeto | ⭐ | Licença | Último push | Nota |
 |---------|---:|---------|-------------|------|
-| [MCP Reference Servers](https://github.com/modelcontextprotocol/servers) — **com apply** | 89,561 | NOASSERTION | 2026-08-10 | Official reference MCP servers (mixed per-server licenses — check each). |
-| [GitHub MCP Server](https://github.com/github/github-mcp-server) | 32,249 | MIT | 2026-08-14 | GitHub tools (issues, PRs, repos) for AI agents. |
-| [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) | 13,169 | Apache-2.0 | 2026-08-14 | Build custom MCP servers in TypeScript. |
+| [MCP Reference Servers](https://github.com/modelcontextprotocol/servers) — **com apply** | 92,634 | NOASSERTION | 2026-12-05 | Official reference MCP servers (mixed per-server licenses — check each). |
+| [GitHub MCP Server](https://github.com/github/github-mcp-server) | 35,055 | MIT | 2026-12-07 | GitHub tools (issues, PRs, repos) for AI agents. |
+| [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) | 13,887 | Apache-2.0 | 2026-12-07 | Build custom MCP servers in TypeScript. |
 
 ### Ferramentas de desenvolvimento com IA
 
 | Projeto | ⭐ | Licença | Último push | Nota |
 |---------|---:|---------|-------------|------|
-| [Superpowers](https://github.com/obra/superpowers) | 272,141 | MIT | 2026-08-13 | Battle-tested skills: brainstorm → plan → implement with TDD. |
-| [Anthropic Skills](https://github.com/anthropics/skills) | 169,406 | none | 2026-08-13 | Official skills examples; check license per skill before reuse. |
-| [Claude Code](https://github.com/anthropics/claude-code) | 141,461 | none | 2026-08-13 | Anthropic's coding agent (proprietary CLI; repo for issues/examples). |
-| [GitHub Spec Kit](https://github.com/github/spec-kit) | 128,380 | MIT | 2026-08-14 | Spec-driven development toolkit; methodology reference for VibeHarness. |
-| [OpenSpec](https://github.com/Fission-AI/OpenSpec) | 64,897 | MIT | 2026-08-14 | Spec-first change workflow for AI coding. |
-| [BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD) | 51,912 | NOASSERTION | 2026-08-14 | Agentic agile framework with PRD-driven workflow. |
-| [Awesome Cursor Rules](https://github.com/PatrickJS/awesome-cursorrules) | 40,588 | CC0-1.0 | 2026-05-30 | Community rule collection; mine for language-specific guardrails. |
-| [Repomix](https://github.com/yamadashy/repomix) | 27,846 | MIT | 2026-08-11 | Reference implementation for context packing (inspired vibe-harness pack). |
-| [Agent OS](https://github.com/BuilderMethods/agent-os) | 5,270 | MIT | 2026-05-05 | Reusable standards/specs/roadmap layers for AI projects. Content-complete methodology repo — slow push cadence is expected (sync's 90-day warning for it is noise). |
+| [Superpowers](https://github.com/obra/superpowers) | 334,452 | MIT | 2026-12-07 | Battle-tested skills: brainstorm → plan → implement with TDD. |
+| [Anthropic Skills](https://github.com/anthropics/skills) | 205,532 | none | 2026-12-04 | Official skills examples; check license per skill before reuse. |
+| [Claude Code](https://github.com/anthropics/claude-code) | 158,443 | none | 2026-12-07 | Anthropic's coding agent (proprietary CLI; repo for issues/examples). |
+| [GitHub Spec Kit](https://github.com/github/spec-kit) | 154,381 | MIT | 2026-12-07 | Spec-driven development toolkit; methodology reference for VibeHarness. |
+| [OpenSpec](https://github.com/Fission-AI/OpenSpec) | 76,627 | MIT | 2026-12-07 | Spec-first change workflow for AI coding. |
+| [BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD) | 56,329 | NOASSERTION | 2026-12-07 | Agentic agile framework with PRD-driven workflow. |
+| [Awesome Cursor Rules](https://github.com/PatrickJS/awesome-cursorrules) | 41,216 | CC0-1.0 | 2026-05-30 | Community rule collection; mine for language-specific guardrails. |
+| [Repomix](https://github.com/yamadashy/repomix) | 29,720 | MIT | 2026-12-06 | Reference implementation for context packing (inspired vibe-harness pack). |
+| [Agent OS](https://github.com/BuilderMethods/agent-os) | 5,679 | MIT | 2026-10-07 | Reusable standards/specs/roadmap layers for AI projects. Content-complete methodology repo — slow push cadence is expected (sync's 90-day warning for it is noise). |
 
 ### Segurança
 
 | Projeto | ⭐ | Licença | Último push | Nota |
 |---------|---:|---------|-------------|------|
-| [Gitleaks](https://github.com/gitleaks/gitleaks) — **com apply** | 28,720 | MIT | 2026-07-29 | Reference secret scanner; pattern source for vibe-harness. |
-| [TruffleHog](https://github.com/trufflesecurity/trufflehog) | 27,462 | AGPL-3.0 | 2026-08-14 | Verified secret detection including git history. |
-| [Semgrep](https://github.com/semgrep/semgrep) | 16,225 | LGPL-2.1 | 2026-08-14 | Fast SAST with community rule packs. |
-| [OSV-Scanner](https://github.com/google/osv-scanner) — **com apply** | 10,832 | Apache-2.0 | 2026-08-14 | Multi-ecosystem CVE scanning via OSV.dev. |
+| [Gitleaks](https://github.com/gitleaks/gitleaks) — **com apply** | 31,636 | MIT | 2026-11-25 | Reference secret scanner; pattern source for vibe-harness. |
+| [TruffleHog](https://github.com/trufflesecurity/trufflehog) | 29,919 | AGPL-3.0 | 2026-12-07 | Verified secret detection including git history. |
+| [Semgrep](https://github.com/semgrep/semgrep) | 18,246 | LGPL-2.1 | 2026-12-08 | Fast SAST with community rule packs. |
+| [OSV-Scanner](https://github.com/google/osv-scanner) — **com apply** | 11,731 | Apache-2.0 | 2026-12-07 | Multi-ecosystem CVE scanning via OSV.dev. |
 
 ### Manutenção de dependências
 
 | Projeto | ⭐ | Licença | Último push | Nota |
 |---------|---:|---------|-------------|------|
-| [Renovate](https://github.com/renovatebot/renovate) | 22,264 | AGPL-3.0 | 2026-08-14 | Automated dependency updates; use as hosted app, not vendored code. |
-| [Dependabot Core](https://github.com/dependabot/dependabot-core) | 5,722 | MIT | 2026-08-14 | Engine behind GitHub Dependabot; prefer the built-in GitHub feature. |
+| [Renovate](https://github.com/renovatebot/renovate) | 23,419 | AGPL-3.0 | 2026-12-08 | Automated dependency updates; use as hosted app, not vendored code. |
+| [Dependabot Core](https://github.com/dependabot/dependabot-core) | 5,899 | MIT | 2026-12-07 | Engine behind GitHub Dependabot; prefer the built-in GitHub feature. |
 
 ---
 
